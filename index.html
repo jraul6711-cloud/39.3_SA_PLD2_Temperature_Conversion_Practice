@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature</title>
+    <!doctype html>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        /* Error message */
+        #error-message {
+            color: red;
+            font-weight: bold;
+            display: none;
+        }
+
+        /* Red border for errors */
+        .error {
+            border: 2px solid red;
+        }
+
+        /* Simple spacing */
+        .result {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Temperature Conversion</h1>
+    <label for="numberInput">Introduce Celsius degrees:</label>
+    <input type="text" id="numberInput">
+    <p id="error-message">Introduce a valid number</p>
+
+    <br><br>
+
+    <button id="convertBtn">Convert</button>
+    <button id="clearBtn">Clear</button>
+
+    <div class="result">
+        <p id="fahrenheit"></p>
+        <p id="kelvin"></p>
+    </div>
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script> -->
+    <script src="./main.js"></script>
+
+</body>
+
+</html>
