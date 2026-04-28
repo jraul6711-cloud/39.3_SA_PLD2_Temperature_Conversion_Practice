@@ -28,7 +28,7 @@
       errorMsg.style.display = "none";
       return true;
     } // if it is a number
-  }
+  } // function validate input
 
   // Convert button
   convertBtn.addEventListener("click", function () {
